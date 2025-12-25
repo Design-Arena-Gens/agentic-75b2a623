@@ -1,5 +1,8 @@
-# Comprehensive .gitignore template for AI-generated projects
-# Covers most common languages, frameworks, and tools
+node_modules
+.next
+out
+.env*.local
+.vercel
 
 # ===== GENERAL =====
 # OS generated files
